@@ -29,3 +29,6 @@
 [submodule "calcite"]
 	path = calcite
 	url = https://github.com/r-arcgis/calcite
+[submodule "s7x"]
+	path = s7x
+	url = https://github.com/JosiahParry/s7x
