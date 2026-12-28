@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-arcgis/r-arcgis.r-universe.dev
 	branch = HEAD
+[submodule "arcgisenrich"]
+	path = arcgisenrich
+	url = https://github.com/r-arcgis/arcgisenrich
 [submodule "arcgisgeocode"]
 	path = arcgisgeocode
 	url = https://github.com/r-arcgis/arcgisgeocode
@@ -17,6 +20,9 @@
 [submodule "arcgisutils"]
 	path = arcgisutils
 	url = https://github.com/r-arcgis/arcgisutils
+[submodule "arcgisviz"]
+	path = arcgisviz
+	url = https://github.com/r-arcgis/arcgisviz
 [submodule "arcpbf"]
 	path = arcpbf
 	url = https://github.com/r-arcgis/arcpbf
